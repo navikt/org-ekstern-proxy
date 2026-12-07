@@ -1,7 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 buildscript {
-    ext.kotlin_version = '2.4.21'
+    ext.kotlin_version = '2.5.0'
     ext.http4k_version = '6.61.0.0'
     ext.kotlin_loggin_version = '3.0.5'
     ext.logback_version = '1.6.8'
