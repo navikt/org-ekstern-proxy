@@ -94,6 +94,7 @@ dependencies {
 
 test {
     useJUnitPlatform()
+    environment 'WHITELIST_FILE', '/whitelist/prod.json'
 }
 
 kotlin {

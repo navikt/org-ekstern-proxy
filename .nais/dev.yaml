@@ -59,6 +59,8 @@ spec:
           namespace: org
         - application: nom-sf-integrasjon
           namespace: org
+        - application: logging
+          namespace: nais-system
   env:
     - name: WHITELIST_FILE
       value: '/whitelist/dev.json'
